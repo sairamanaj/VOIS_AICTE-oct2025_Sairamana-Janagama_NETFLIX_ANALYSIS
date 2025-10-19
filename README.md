@@ -1,0 +1,2 @@
+# VOIS_AICTE-oct2025_Sairamana-Janagama_NETFLIX_ANALYSIS
+Netflix data analysis using llms VOIS_AICTE_INTERNSHIP
